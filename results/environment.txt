@@ -1,0 +1,8 @@
+java.version=21.0.13
+java.vendor=Eclipse Adoptium
+os.name=Linux
+os.arch=amd64
+os.version=7.0.0-44-generic
+availableProcessors=4
+maxMemoryMB=1984
+bouncycastle=bcprov-jdk18on 1.87 (Ascon-AEAD128 only; other ciphers use the JDK provider)

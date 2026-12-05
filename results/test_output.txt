@@ -1,0 +1,38 @@
+== AES-256-GCM (authenticated=true) ==
+PASS AES-256-GCM round-trip 16 B
+PASS AES-256-GCM round-trip 1024 B
+PASS AES-256-GCM round-trip 65536 B
+PASS AES-256-GCM round-trip 1048576 B
+PASS AES-256-GCM wrong key rejected
+PASS AES-256-GCM ciphertext tampering detected
+PASS AES-256-GCM tag tampering detected
+
+== ChaCha20-Poly1305 (authenticated=true) ==
+PASS ChaCha20-Poly1305 round-trip 16 B
+PASS ChaCha20-Poly1305 round-trip 1024 B
+PASS ChaCha20-Poly1305 round-trip 65536 B
+PASS ChaCha20-Poly1305 round-trip 1048576 B
+PASS ChaCha20-Poly1305 wrong key rejected
+PASS ChaCha20-Poly1305 ciphertext tampering detected
+PASS ChaCha20-Poly1305 tag tampering detected
+
+== Ascon-AEAD128 (authenticated=true) ==
+PASS Ascon-AEAD128 round-trip 16 B
+PASS Ascon-AEAD128 round-trip 1024 B
+PASS Ascon-AEAD128 round-trip 65536 B
+PASS Ascon-AEAD128 round-trip 1048576 B
+PASS Ascon-AEAD128 wrong key rejected
+PASS Ascon-AEAD128 ciphertext tampering detected
+PASS Ascon-AEAD128 tag tampering detected
+
+== RC4 (insecure baseline) (authenticated=false) ==
+PASS RC4 (insecure baseline) round-trip 16 B
+PASS RC4 (insecure baseline) round-trip 1024 B
+PASS RC4 (insecure baseline) round-trip 65536 B
+PASS RC4 (insecure baseline) round-trip 1048576 B
+PASS RC4 (insecure baseline) wrong key NOT rejected (expected: insecure)
+PASS RC4 (insecure baseline) ciphertext tampering NOT detected (expected: insecure)
+SKIP RC4 (insecure baseline) tag tampering ? scheme has no authentication tag
+
+TEST SUMMARY: 27 passed, 0 failed
+ALL TESTS PASSED
